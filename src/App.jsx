@@ -2,7 +2,7 @@ import React, { useState, useRef } from 'react';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
 import { Activity, Thermometer, Droplets, Battery, MapPin, Zap, BrainCircuit, Usb } from 'lucide-react';
 
-export default function App() {
+export default function App() { 
   const [port, setPort] = useState(null);
   const [isConnected, setIsConnected] = useState(false);
   const [isSimulating, setIsSimulating] = useState(false);
